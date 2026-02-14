@@ -165,3 +165,5 @@ export class EbayProvider {
     };
   }
 }
+
+// consistency pass

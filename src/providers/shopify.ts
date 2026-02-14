@@ -171,3 +171,5 @@ export class ShopifyProvider {
     };
   }
 }
+
+// consistency pass
